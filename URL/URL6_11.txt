@@ -1,0 +1,2 @@
+Final Project: Hand Music - make music with your hands (MediaPipe)
+https://github.com/324033/324033.github.io/tree/main/code/final-project
