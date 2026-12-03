@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large files – downloaded automatically on first start (GitHub allows max. 100 MB per file)
+models/*.task
+soundfonts/*.sf2
+*.part
+
+# Personal data
+highscores.json
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
