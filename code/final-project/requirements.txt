@@ -1,7 +1,8 @@
-mediapipe
-opencv-python
-numpy
-pygame
-tinysoundfont
-pyaudio
-pedalboard
+# Tested versions (Python 3.12, Windows) – pinned so a fresh install behaves exactly the same
+mediapipe==1.2.3
+opencv-python==5.1.0.95
+numpy==2.5.5
+pygame==2.6.1
+tinysoundfont==0.3.7
+PyAudio==0.2.14
+pedalboard==0.9.26
